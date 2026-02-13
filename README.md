@@ -205,16 +205,15 @@ print(f"Ultralytics version: {ultralytics.__version__}")
 
 ```
 📦 Yolov12/
+├── 📄 main.py                         # Main script for facial emotion detection
 ├── 📄 README.md                       # Project documentation (this file)
 ├── 📁 Code/                           # Implementation notebooks
 │   ├── 📓 facial_emotion_detection_with_yolov8n_from_kaggle.ipynb
 │   ├── 📓 facial_emotion_detection_with_yolov11n_from_kaggle.ipynb
 │   └── 📓 facial_emotion_detection_with_yolov12n_from_kaggle.ipynb
 ├── 📁 Paper/                          # Research paper and supplementary materials
-│   └── 📄 Enhancing_Real-Time_Facial_Emotion_Detection_with_YOLOv12_Architecture.pdf
-├── 📁 Models/                         # Trained model weights (to be added)
-├── 📁 Data/                           # Dataset directory (to be configured)
-└── 📁 Results/                        # Output visualizations and metrics
+└── 📁 Save Model/                     # Trained model weights
+    └── 📄 best.pt
 ```
 
 ---
